@@ -30,7 +30,7 @@ export default defineConfig({
   base: pagesBase(),
   plugins: [react()],
   test: {
-    environment: "jsdom",
+    environment: "node",
     globals: true,
     setupFiles: "./vitest.setup.ts",
     exclude: ["tests/e2e/**", "node_modules/**", "dist/**"],
